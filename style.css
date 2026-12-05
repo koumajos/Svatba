@@ -169,7 +169,6 @@ em { color: var(--blue-dark); font-style: normal; }
 .mapka__legend .mk { justify-self: center; }
 .route { display: block; height: 0; width: 30px; justify-self: center; border-top: 5px dotted; }
 .route--road { border-color: #4f74c4; }
-.route--old { border-color: #3f8a4d; }
 .gmap { margin: 56px auto 0; text-align: center; }
 .gmap h3 { margin: 0 0 14px; }
 .gmap__frame { width: min(480px, 100%); aspect-ratio: 1 / 1; margin: 0 auto; border: 3px solid #d9bf94; border-radius: 4px; overflow: hidden; background: var(--bg-alt);
